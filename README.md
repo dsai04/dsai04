@@ -140,7 +140,7 @@ I'm a data analyst with a mechanical engineering background — which means I wa
 ---
 
 ## 🎓 Education
-
+**PGP IN DATA SCIENCE & GENERATIVE AI** — Great Learning · The University of Texas Austin, McCombs School of Business · 2022 - Ongoing
 **B.E. in Mechanical Engineering** — M S Ramaiah Institute of Technology · 2022–2026
 Relevant coursework: Python Programming, SQL, Data Analytics and Modeling
 
